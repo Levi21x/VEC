@@ -1,0 +1,31 @@
+# ---- PRIVATE: never pushed -------------------------------------------------------------
+# Your video projects (footage, edits, logs, exports). Only the empty folder marker is shared.
+videos/*
+!videos/.gitkeep
+
+# Style research on reference channels (downloaded videos, frames, audio, test renders)
+research/
+
+# Your personal rules and learned facts (Claude Code reads it next to CLAUDE.md)
+CLAUDE.local.md
+
+# API keys: only the blank template is shared
+.secrets/*
+!.secrets/keys.env.example
+.env
+.env.*
+.claude/skills/ghost-editor/.env
+
+# Holds the OpenChatCut MCP token once connected (setup copies .mcp.json.example)
+.mcp.json
+.claude/settings.local.json
+
+# ---- REBUILT on each machine by scripts/setup.sh -------------------------------------
+# ffmpeg, Node, uv, Python venvs, caches, Remotion, OpenChatCut, the video-skills mirror
+tools/
+
+# ---- junk ------------------------------------------------------------------------------
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/

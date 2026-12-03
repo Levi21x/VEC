@@ -1,0 +1,110 @@
+{
+  "about": "Product page re-laid natively for 1920x1080 (long-form / YouTube). Read by productpage169.py. ONLY the geometry, the type sizes and the long-form budgets live here; the palette, the type voices, the motion system, the sound rules and the insert frames are read from house.json (one house look).",
+  "frame": "1920x1080",
+  "layout": "1920x1080 at 30 fps, no app UI over the picture: everything editorial inside the 5 % title-safe box (x 54-1866, y 54-1026). FACE: the plate full frame as shot, a slow linear push 1.00 -> 1.04 about the face, at most 3 hard punch-ins a reel; the white two-tier captions sit on the chest (centre) or in the free column left / right of the speaker, from y 690, on the house scrim. OVERLAYS: a picture or UI card on top of the full-frame speaker, beside him, never over the face core. HOOK: the hook gradient page, the plate scaled 0.8 into a rounded footage card on the right (x 1004-1824, from y 400, radius 52) with the BiRefNet cut-out in front (the head breaks the card top by ~30 % of its height), the dark file card at the top left, the black headline under it (x 120, fitted to 800 px). SPLIT: the split gradient, the same footage card + cut-out on one side, a white panel (940 px, bleeding off the frame edge, radius 56 on its inner bottom corner) sliding in from the other side carrying a picture, a numeral, a UI card or a drawing. PAGES: white, the picture / drawing on one side, the black two-tier title on the other, a virtual camera between rects, callouts drawing on. The pill slot is fixed for the whole reel (y 936-1012, centred).",
+  "type": {
+    "floor_px": {
+      "text": 48,
+      "small": 30
+    },
+    "floor_note": "captions, pill, titles, the hook headline, numerals and the lower third's first tier >= 48 px; labels, callout labels, UI-card rows, the polaroid caption and the lower third's second tier >= 30 px (a 1080p screen, viewed at desk distance)",
+    "pill": {
+      "font": 50,
+      "h": 76,
+      "top": 936
+    },
+    "captions": {
+      "top": 690,
+      "sizes": {
+        "sans": 72,
+        "serif": 112,
+        "reg": 72
+      },
+      "fit": {
+        "centre": 1100,
+        "side": 700
+      },
+      "side_x": 120,
+      "scrim_from": 620
+    },
+    "title": {
+      "sizes": [
+        96,
+        156
+      ],
+      "fit": [
+        820,
+        900
+      ]
+    },
+    "hook": {
+      "sizes": {
+        "sans": 100,
+        "serif": 136,
+        "reg": 100
+      },
+      "fit": 820
+    },
+    "label": 36,
+    "lower_third": {
+      "t1": 54,
+      "t2": 40,
+      "pad": 30,
+      "bar": 8
+    }
+  },
+  "geometry": {
+    "safe": [
+      54,
+      54,
+      1866,
+      1026
+    ],
+    "plate_card": {
+      "scale": 0.8,
+      "top": 400,
+      "w": 820,
+      "radius": 52,
+      "margin": 96,
+      "break_frac": 0.3
+    },
+    "hook": {
+      "file_card": [
+        120,
+        190,
+        640,
+        190
+      ],
+      "headline_x": 120,
+      "headline_gap": 64
+    },
+    "split": {
+      "panel_w": 940,
+      "panel_top": -40,
+      "panel_h": 1050,
+      "radius": 56
+    },
+    "gallery": {
+      "pic": [
+        96,
+        96,
+        1200,
+        800
+      ],
+      "counter_x": 1420,
+      "counter_top": 290,
+      "counter_size": 240
+    },
+    "lower_third": {
+      "x": 96,
+      "bottom": 1000
+    }
+  },
+  "budgets": {
+    "face_min_pct": 65,
+    "page_max_s": 6.0,
+    "inserts_per_min_max": 3,
+    "punch_max": 3,
+    "note": "long-form: facereel's talking-head budgets (the face >= 65 %, <= 3 inserts a minute counted as facereel unions them) + the house's page cap (one full-screen page or gallery <= 6 s); the hook and the splits count as face (the speaker is on screen)"
+  }
+}

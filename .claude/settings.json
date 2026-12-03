@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ -n \"$CLAUDE_ENV_FILE\" ] && { printf 'VEC=\"%s\"\\n' \"$CLAUDE_PROJECT_DIR\"; cat \"$CLAUDE_PROJECT_DIR/env.sh\"; } >> \"$CLAUDE_ENV_FILE\"; exit 0"
+          }
+        ]
+      }
+    ]
+  }
+}

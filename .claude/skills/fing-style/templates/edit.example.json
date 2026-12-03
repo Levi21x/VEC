@@ -1,0 +1,215 @@
+{
+ "name": "example-ghost-story",
+ "grade": false,
+ "frame": [
+  1920,
+  960
+ ],
+ "fps": 24,
+ "words": "../cut/build/words.cut.json",
+ "host": {
+  "video": "../cut/assets/plate.mp4",
+  "audio": "../cut/assets/voice.wav",
+  "room": "relight",
+  "origin": [
+   0.52,
+   0.53
+  ],
+  "eye": 0.36,
+  "tight": 1.18,
+  "matte": "../cut/assets/plate-matte.webm"
+ },
+ "brand": {
+  "sting": [
+   "YOUR",
+   "CHANNEL"
+  ],
+  "end_tag": "a true story."
+ },
+ "spine": [
+  {
+   "t": "black",
+   "dur": 0.8
+  },
+  {
+   "t": "host",
+   "in": 0.0,
+   "out": 10.6,
+   "size": "wide"
+  },
+  {
+   "t": "host",
+   "in": 10.6,
+   "out": 26.21,
+   "size": "tight"
+  },
+  {
+   "t": "title",
+   "text": "the old library",
+   "dur": 4.5,
+   "bg": {
+    "host_at": 25.6
+   }
+  },
+  {
+   "t": "black",
+   "dur": 0.8
+  },
+  {
+   "t": "host",
+   "in": 26.21,
+   "out": 39.71,
+   "size": "wide"
+  },
+  {
+   "t": "host",
+   "in": 39.71,
+   "out": 44.25,
+   "size": "tight"
+  },
+  {
+   "t": "black",
+   "dur": 1.6,
+   "silence": true
+  },
+  {
+   "t": "host",
+   "in": 44.25,
+   "out": 46.79,
+   "size": "tight"
+  },
+  {
+   "t": "black",
+   "dur": 1.2
+  },
+  {
+   "t": "end",
+   "dur": 4.0
+  }
+ ],
+ "bw": [
+  {
+   "at_word": "the scariest part",
+   "hold": 0.8
+  },
+  {
+   "from_src": 44.25,
+   "to_src": 46.79
+  }
+ ],
+ "overlays": [
+  {
+   "t": "sting",
+   "at": 0.2,
+   "dur": 2.4
+  },
+  {
+   "t": "text",
+   "style": "stamp",
+   "text": "Winter, 2019",
+   "at_word": "that winter",
+   "dur": 2.4
+  },
+  {
+   "t": "broll",
+   "src": "../../assets/broll/photo_1.jpg",
+   "at_word": "night shift",
+   "dur": 2.6,
+   "credit": "Photo: <author> / <licence> / <source>"
+  },
+  {
+   "t": "text",
+   "style": "keyword",
+   "text": "alone",
+   "at_word": "alone",
+   "dur": 1.6
+  },
+  {
+   "t": "broll",
+   "src": "../../assets/broll/ai_room.png",
+   "at_word": "the reading room",
+   "dur": 3.6,
+   "fx": [
+    "rgb",
+    "vignette",
+    "grain",
+    "teal"
+   ],
+   "credit": "Image: AI-generated (ChatGPT)"
+  },
+  {
+   "t": "split",
+   "src": "../../assets/broll/photo_2.jpg",
+   "at_word": "So the story here",
+   "dur": 4.2,
+   "credit": "Photo: <author> / <licence> / <source>"
+  },
+  {
+   "t": "broll",
+   "src": "../../assets/broll/ai_corridor.png",
+   "at_word": "that reading room",
+   "dur": 2.6,
+   "fx": [
+    "rgb",
+    "vignette",
+    "vhs"
+   ],
+   "rec": true,
+   "credit": "Image: AI-generated (ChatGPT)"
+  },
+  {
+   "t": "broll",
+   "kind": "card",
+   "src": "../../assets/broll/document_scan.png",
+   "at_word": "a page turned, someone",
+   "dur": 3.0,
+   "fx": [
+    "rgb",
+    "vignette"
+   ],
+   "credit": "Photo: <author> / <licence> / <source>"
+  },
+  {
+   "t": "broll",
+   "src": "../../assets/broll/photo_3.jpg",
+   "at_word": "on the desk",
+   "dur": 1.15,
+   "fx": [
+    "rgb",
+    "vignette",
+    "grain",
+    "redtint"
+   ],
+   "credit": "Photo: <author> / <licence> / <source>"
+  },
+  {
+   "t": "text",
+   "style": "quote",
+   "text": "the scariest part",
+   "at_word": "the scariest part",
+   "dur": 1.8
+  },
+  {
+   "t": "text",
+   "style": "slam",
+   "text": "no one",
+   "at_word": "no one",
+   "dur": 1.5
+  }
+ ],
+ "audio": {
+  "music": [
+   {
+    "src": "../../assets/music/score.mp3",
+    "at": 0.6,
+    "level_db": -11,
+    "fade_in": 2.0,
+    "fade_out": 3.0
+   }
+  ],
+  "duck_db": 3,
+  "lufs": -14,
+  "true_peak": -1.0
+ },
+ "_comment": "Working example (a generic short ghost story: every phrase, image and time is a placeholder; at_word phrases must come from YOUR transcript). Place as videos/<v>/long-form/work/fing/edit.json; paths are relative to it. See references/edit-json.md."
+}
